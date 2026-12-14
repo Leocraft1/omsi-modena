@@ -1,0 +1,504 @@
+RIEPILOGO GTFS MODENA FILTRATO (corse fuori perimetro scartate: 166)
+================================================================================
+
+LINEA MO7 | Corse totali: 276 | Varianti percorso: 5
+--------------------------------------------------------------------------------
+  [V01] Dir:0 | Corse:130 | Fermate:26 | 05:41-20:15 | Dest: N/D
+        Partenza : GOTTARDI (MO149)
+        Arrivo   : GRAMSCI (MO6909)
+        Nodi     : MODENA  AUTOSTAZIONE -> STAZIONE FS
+  [V02] Dir:1 | Corse:128 | Fermate:25 | 06:03-20:35 | Dest: N/D
+        Partenza : GRAMSCI (MO6909)
+        Arrivo   : GOTTARDI (MO149)
+        Nodi     : STAZIONE FS -> MODENA  AUTOSTAZIONE
+  [V03] Dir:1 | Corse: 10 | Fermate:21 | 05:20-21:30 | Dest: N/D
+        Partenza : STAZIONE FS (MO6132)
+        Arrivo   : GOTTARDI (MO149)
+        Nodi     : STAZIONE FS -> MODENA  AUTOSTAZIONE
+  [V04] Dir:0 | Corse:  7 | Fermate:21 | 20:25-21:25 | Dest: N/D
+        Partenza : GOTTARDI (MO149)
+        Arrivo   : STAZIONE FS (MO6132)
+        Nodi     : MODENA  AUTOSTAZIONE -> STAZIONE FS
+  [V05] Dir:0 | Corse:  1 | Fermate:17 | 21:51-21:51 | Dest: N/D
+        Partenza : GOTTARDI (MO149)
+        Arrivo   : MODENA  AUTOSTAZIONE (MO5003)
+        Nodi     : MODENA  AUTOSTAZIONE
+
+LINEA MO11 | Corse totali: 146 | Varianti percorso: 3
+--------------------------------------------------------------------------------
+  [V01] Dir:0 | Corse: 73 | Fermate:35 | 05:30-20:05 | Dest: N/D
+        Partenza : SANT'ANNA CAPOLINEA (MO6910)
+        Arrivo   : ZODIACO (MO6618)
+        Nodi     : SANT'ANNA CAPOLINEA -> STAZIONE FS
+  [V02] Dir:1 | Corse: 72 | Fermate:36 | 06:02-20:10 | Dest: N/D
+        Partenza : ZODIACO (MO6618)
+        Arrivo   : SANT'ANNA CAPOLINEA (MO6910)
+        Nodi     : STAZIONE FS -> SANT'ANNA CAPOLINEA
+  [V03] Dir:1 | Corse:  1 | Fermate:24 | 20:38-20:38 | Dest: N/D
+        Partenza : ZODIACO (MO6618)
+        Arrivo   : STAZIONE FS (MO6119)
+        Nodi     : STAZIONE FS
+
+LINEA MO2 | Corse totali: 352 | Varianti percorso: 7
+--------------------------------------------------------------------------------
+  [V01] Dir:0 | Corse:114 | Fermate:44 | 05:55-20:30 | Dest: N/D
+        Partenza : SANT'ANNA CAPOLINEA (MO6910)
+        Arrivo   : SAN DAMASO (MO6448)
+        Nodi     : SANT'ANNA CAPOLINEA -> Sant'Anna bv Suore -> MODENA  AUTOSTAZIONE
+  [V02] Dir:1 | Corse:112 | Fermate:43 | 05:55-20:30 | Dest: N/D
+        Partenza : SAN DAMASO (MO6448)
+        Arrivo   : SANT'ANNA CAPOLINEA (MO6910)
+        Nodi     : MODENA  AUTOSTAZIONE -> Sant'Anna bv Suore -> SANT'ANNA CAPOLINEA
+  [V03] Dir:0 | Corse: 61 | Fermate:43 | 06:15-20:05 | Dest: N/D
+        Partenza : SANT'ANNA CAPOLINEA (MO6910)
+        Arrivo   : SAN DONNINO (MO675)
+        Nodi     : SANT'ANNA CAPOLINEA -> Sant'Anna bv Suore -> MODENA  AUTOSTAZIONE -> SAN DONNINO
+  [V04] Dir:1 | Corse: 54 | Fermate:44 | 08:08-20:08 | Dest: N/D
+        Partenza : SAN DONNINO (MO675)
+        Arrivo   : SANT'ANNA CAPOLINEA (MO6910)
+        Nodi     : SAN DONNINO -> MODENA  AUTOSTAZIONE -> Sant'Anna bv Suore -> SANT'ANNA CAPOLINEA
+  [V05] Dir:1 | Corse:  9 | Fermate:50 | 06:15-08:09 | Dest: N/D
+        Partenza : SAN DONNINO (MO675)
+        Arrivo   : SANT'ANNA CAPOLINEA (MO6910)
+        Nodi     : SAN DONNINO -> MODENA  AUTOSTAZIONE -> Sant'Anna bv Suore -> SANT'ANNA CAPOLINEA
+  [V06] Dir:0 | Corse:  1 | Fermate:31 | 05:52-05:52 | Dest: N/D
+        Partenza : MODENA  AUTOSTAZIONE (MO6121)
+        Arrivo   : SAN DONNINO (MO675)
+        Nodi     : MODENA  AUTOSTAZIONE -> SAN DONNINO
+  [V07] Dir:1 | Corse:  1 | Fermate:31 | 20:45-20:45 | Dest: N/D
+        Partenza : SAN DAMASO (MO6448)
+        Arrivo   : MODENA  AUTOSTAZIONE (MO5003)
+        Nodi     : MODENA  AUTOSTAZIONE
+
+LINEA MO13 | Corse totali: 171 | Varianti percorso: 7
+--------------------------------------------------------------------------------
+  [V01] Dir:1 | Corse: 69 | Fermate:33 | 05:50-20:22 | Dest: N/D
+        Partenza : SANT'ANNA CAPOLINEA (MO6910)
+        Arrivo   : OSPEDALE BAGGIOVARA (MO2530)
+        Nodi     : SANT'ANNA CAPOLINEA -> Sant'Anna bv Suore -> STAZIONE FS -> MODENA  AUTOSTAZIONE
+  [V02] Dir:0 | Corse: 67 | Fermate:38 | 06:05-20:55 | Dest: N/D
+        Partenza : OSPEDALE BAGGIOVARA (MO2530)
+        Arrivo   : SANT'ANNA CAPOLINEA (MO6910)
+        Nodi     : MODENA  AUTOSTAZIONE -> STAZIONE FS -> Sant'Anna bv Suore -> SANT'ANNA CAPOLINEA
+  [V03] Dir:1 | Corse: 15 | Fermate:35 | 07:30-14:55 | Dest: N/D
+        Partenza : Carceri (MO6880)
+        Arrivo   : OSPEDALE BAGGIOVARA (MO2530)
+        Nodi     : SANT'ANNA CAPOLINEA -> Sant'Anna bv Suore -> STAZIONE FS -> MODENA  AUTOSTAZIONE
+  [V04] Dir:0 | Corse: 12 | Fermate:42 | 06:45-14:11 | Dest: N/D
+        Partenza : OSPEDALE BAGGIOVARA (MO2530)
+        Arrivo   : Carceri (MO6880)
+        Nodi     : MODENA  AUTOSTAZIONE -> STAZIONE FS -> Sant'Anna bv Suore -> SANT'ANNA
+  [V05] Dir:0 | Corse:  4 | Fermate:40 | 09:11-13:11 | Dest: N/D
+        Partenza : OSPEDALE BAGGIOVARA (MO2530)
+        Arrivo   : SANT'ANNA CAPOLINEA (MO6910)
+        Nodi     : MODENA  AUTOSTAZIONE -> STAZIONE FS -> Sant'Anna bv Suore -> SANT'ANNA CAPOLINEA
+  [V06] Dir:0 | Corse:  3 | Fermate:40 | 08:31-12:31 | Dest: N/D
+        Partenza : OSPEDALE BAGGIOVARA (MO2530)
+        Arrivo   : Carceri (MO6880)
+        Nodi     : MODENA  AUTOSTAZIONE -> STAZIONE FS -> Sant'Anna bv Suore -> SANT'ANNA
+  [V07] Dir:1 | Corse:  1 | Fermate:21 | 05:42-05:42 | Dest: N/D
+        Partenza : MODENA  AUTOSTAZIONE (MO6121)
+        Arrivo   : OSPEDALE BAGGIOVARA (MO2530)
+        Nodi     : MODENA  AUTOSTAZIONE
+
+LINEA MO13F | Corse totali: 150 | Varianti percorso: 7
+--------------------------------------------------------------------------------
+  [V01] Dir:1 | Corse: 59 | Fermate:37 | 05:40-20:30 | Dest: N/D
+        Partenza : SANT'ANNA CAPOLINEA (MO6910)
+        Arrivo   : OSPEDALE BAGGIOVARA (MO2530)
+        Nodi     : SANT'ANNA CAPOLINEA -> Sant'Anna bv Suore -> STAZIONE FS -> MODENA  AUTOSTAZIONE
+  [V02] Dir:0 | Corse: 39 | Fermate:43 | 06:04-21:00 | Dest: N/D
+        Partenza : OSPEDALE BAGGIOVARA (MO2530)
+        Arrivo   : SANT'ANNA CAPOLINEA (MO6910)
+        Nodi     : MODENA  AUTOSTAZIONE -> STAZIONE FS -> Sant'Anna bv Suore -> SANT'ANNA CAPOLINEA
+  [V03] Dir:0 | Corse: 20 | Fermate:45 | 08:08-19:10 | Dest: N/D
+        Partenza : OSPEDALE BAGGIOVARA (MO2530)
+        Arrivo   : SANT'ANNA CAPOLINEA (MO6910)
+        Nodi     : MODENA  AUTOSTAZIONE -> STAZIONE FS -> Sant'Anna bv Suore -> SANT'ANNA CAPOLINEA
+  [V04] Dir:1 | Corse: 15 | Fermate:39 | 07:43-14:28 | Dest: N/D
+        Partenza : Carceri (MO6880)
+        Arrivo   : OSPEDALE BAGGIOVARA (MO2530)
+        Nodi     : SANT'ANNA CAPOLINEA -> Sant'Anna bv Suore -> STAZIONE FS -> MODENA  AUTOSTAZIONE
+  [V05] Dir:0 | Corse: 13 | Fermate:45 | 06:44-13:40 | Dest: N/D
+        Partenza : OSPEDALE BAGGIOVARA (MO2530)
+        Arrivo   : Carceri (MO6880)
+        Nodi     : MODENA  AUTOSTAZIONE -> STAZIONE FS -> Sant'Anna bv Suore -> SANT'ANNA
+  [V06] Dir:0 | Corse:  3 | Fermate:47 | 11:08-13:08 | Dest: N/D
+        Partenza : OSPEDALE BAGGIOVARA (MO2530)
+        Arrivo   : Carceri (MO6880)
+        Nodi     : MODENA  AUTOSTAZIONE -> STAZIONE FS -> Sant'Anna bv Suore -> SANT'ANNA
+  [V07] Dir:1 | Corse:  1 | Fermate:21 | 05:40-05:40 | Dest: N/D
+        Partenza : MODENA  AUTOSTAZIONE (MO6121)
+        Arrivo   : OSPEDALE BAGGIOVARA (MO2530)
+        Nodi     : MODENA  AUTOSTAZIONE
+
+LINEA MO7F | Corse totali: 169 | Varianti percorso: 5
+--------------------------------------------------------------------------------
+  [V01] Dir:1 | Corse: 80 | Fermate:28 | 06:05-20:25 | Dest: N/D
+        Partenza : GRAMSCI (MO6909)
+        Arrivo   : GOTTARDI (MO149)
+        Nodi     : STAZIONE FS -> MODENA  AUTOSTAZIONE
+  [V02] Dir:0 | Corse: 78 | Fermate:29 | 05:45-20:00 | Dest: N/D
+        Partenza : GOTTARDI (MO149)
+        Arrivo   : GRAMSCI (MO6909)
+        Nodi     : MODENA  AUTOSTAZIONE -> STAZIONE FS
+  [V03] Dir:0 | Corse:  6 | Fermate:24 | 20:10-21:00 | Dest: N/D
+        Partenza : GOTTARDI (MO149)
+        Arrivo   : STAZIONE FS (MO6132)
+        Nodi     : MODENA  AUTOSTAZIONE -> STAZIONE FS
+  [V04] Dir:1 | Corse:  4 | Fermate:24 | 05:40-21:30 | Dest: N/D
+        Partenza : STAZIONE FS (MO6132)
+        Arrivo   : GOTTARDI (MO149)
+        Nodi     : STAZIONE FS -> MODENA  AUTOSTAZIONE
+  [V05] Dir:0 | Corse:  1 | Fermate:20 | 21:31-21:31 | Dest: N/D
+        Partenza : GOTTARDI (MO149)
+        Arrivo   : MODENA  AUTOSTAZIONE (MO5003)
+        Nodi     : MODENA  AUTOSTAZIONE
+
+LINEA MO4 | Corse totali: 291 | Varianti percorso: 6
+--------------------------------------------------------------------------------
+  [V01] Dir:1 | Corse:143 | Fermate:43 | 06:00-20:25 | Dest: N/D
+        Partenza : GALILEI (MO6722)
+        Arrivo   : Vaciglio Nord (MO3571)
+        Nodi     : MODENA  AUTOSTAZIONE -> STAZIONE FS
+  [V02] Dir:0 | Corse:131 | Fermate:39 | 06:12-20:15 | Dest: N/D
+        Partenza : Vaciglio Nord (MO3571)
+        Arrivo   : GALILEI (MO6722)
+        Nodi     : STAZIONE FS -> MODENA  AUTOSTAZIONE
+  [V03] Dir:0 | Corse: 12 | Fermate:41 | 06:00-08:45 | Dest: N/D
+        Partenza : Vaciglio Nord (MO3571)
+        Arrivo   : GALILEI (MO6722)
+        Nodi     : STAZIONE FS -> MODENA  AUTOSTAZIONE
+  [V04] Dir:0 | Corse:  2 | Fermate:14 | 05:39-05:54 | Dest: N/D
+        Partenza : MODENA  AUTOSTAZIONE (MO5003)
+        Arrivo   : GALILEI (MO6722)
+        Nodi     : MODENA  AUTOSTAZIONE
+  [V05] Dir:1 | Corse:  2 | Fermate:21 | 20:15-20:25 | Dest: N/D
+        Partenza : GALILEI (MO6722)
+        Arrivo   : STAZIONE FS (MO6134)
+        Nodi     : MODENA  AUTOSTAZIONE -> STAZIONE FS
+  [V06] Dir:0 | Corse:  1 | Fermate:26 | 20:30-20:30 | Dest: N/D
+        Partenza : Vaciglio Nord (MO3571)
+        Arrivo   : MODENA  AUTOSTAZIONE (MO5003)
+        Nodi     : STAZIONE FS -> MODENA  AUTOSTAZIONE
+
+LINEA MO1 | Corse totali: 288 | Varianti percorso: 13
+--------------------------------------------------------------------------------
+  [V01] Dir:0 | Corse: 91 | Fermate:44 | 06:13-20:30 | Dest: N/D
+        Partenza : ARIETE (MO185)
+        Arrivo   : MARINUZZI (MO2703)
+        Nodi     : MODENA  AUTOSTAZIONE -> STAZIONE FS
+  [V02] Dir:1 | Corse: 90 | Fermate:41 | 06:00-20:20 | Dest: N/D
+        Partenza : MARINUZZI (MO2703)
+        Arrivo   : ARIETE (MO185)
+        Nodi     : STAZIONE FS -> MODENA  AUTOSTAZIONE
+  [V03] Dir:1 | Corse: 48 | Fermate:43 | 06:15-20:20 | Dest: N/D
+        Partenza : MODENA EST (MO6337)
+        Arrivo   : ARIETE (MO185)
+        Nodi     : STAZIONE FS -> MODENA  AUTOSTAZIONE
+  [V04] Dir:0 | Corse: 47 | Fermate:44 | 06:11-20:10 | Dest: N/D
+        Partenza : ARIETE (MO185)
+        Arrivo   : MODENA EST (MO6337)
+        Nodi     : MODENA  AUTOSTAZIONE -> STAZIONE FS
+  [V05] Dir:0 | Corse:  3 | Fermate:42 | 07:50-14:10 | Dest: N/D
+        Partenza : POLO LEONARDO (MO6783)
+        Arrivo   : MODENA EST (MO6337)
+        Nodi     : MODENA  AUTOSTAZIONE -> STAZIONE FS
+  [V06] Dir:1 | Corse:  2 | Fermate:40 | 07:05-13:22 | Dest: N/D
+        Partenza : MODENA EST (MO6337)
+        Arrivo   : POLO LEONARDO (MO6783)
+        Nodi     : STAZIONE FS -> MODENA  AUTOSTAZIONE
+  [V07] Dir:0 | Corse:  1 | Fermate:28 | 05:50-05:50 | Dest: N/D
+        Partenza : MODENA  AUTOSTAZIONE (MO6121)
+        Arrivo   : MODENA EST (MO6337)
+        Nodi     : MODENA  AUTOSTAZIONE -> STAZIONE FS
+  [V08] Dir:0 | Corse:  1 | Fermate:15 | 13:05-13:05 | Dest: N/D
+        Partenza : POLO LEONARDO (MO6783)
+        Arrivo   : MODENA  AUTOSTAZIONE (MO6121)
+        Nodi     : MODENA  AUTOSTAZIONE
+  [V09] Dir:0 | Corse:  1 | Fermate:42 | 13:05-13:05 | Dest: N/D
+        Partenza : POLO LEONARDO (MO6783)
+        Arrivo   : MARINUZZI (MO2703)
+        Nodi     : MODENA  AUTOSTAZIONE -> STAZIONE FS
+  [V10] Dir:1 | Corse:  1 | Fermate:36 | 12:22-12:22 | Dest: N/D
+        Partenza : MARINUZZI (MO2703)
+        Arrivo   : POLO LEONARDO (MO6783)
+        Nodi     : STAZIONE FS -> MODENA  AUTOSTAZIONE
+  [V11] Dir:1 | Corse:  1 | Fermate:27 | 07:20-07:20 | Dest: N/D
+        Partenza : Bonacini (MO2607)
+        Arrivo   : POLO LEONARDO (MO6783)
+        Nodi     : STAZIONE FS -> MODENA  AUTOSTAZIONE
+  [V12] Dir:1 | Corse:  1 | Fermate:20 | 07:50-07:50 | Dest: N/D
+        Partenza : STAZIONE FS (MO6133)
+        Arrivo   : VILLAGGIO Z (MO3682)
+        Nodi     : STAZIONE FS -> MODENA  AUTOSTAZIONE
+  [V13] Dir:1 | Corse:  1 | Fermate:40 | 07:05-07:05 | Dest: N/D
+        Partenza : Degli Scarlatti (MO98)
+        Arrivo   : POLO LEONARDO (MO6783)
+        Nodi     : MODENA  AUTOSTAZIONE
+
+LINEA MO10 | Corse totali: 132 | Varianti percorso: 16
+--------------------------------------------------------------------------------
+  [V01] Dir:1 | Corse: 38 | Fermate:44 | 06:05-19:55 | Dest: N/D
+        Partenza : COGNENTO (MO2907)
+        Arrivo   : ALBARETO (MO75)
+        Nodi     : MODENA  AUTOSTAZIONE
+  [V02] Dir:0 | Corse: 37 | Fermate:50 | 05:55-19:40 | Dest: N/D
+        Partenza : ALBARETO (MO75)
+        Arrivo   : COGNENTO (MO2907)
+        Nodi     : MODENA  AUTOSTAZIONE
+  [V03] Dir:0 | Corse: 22 | Fermate:52 | 06:16-20:00 | Dest: N/D
+        Partenza : LA ROCCA (MO3233)
+        Arrivo   : COGNENTO (MO2907)
+        Nodi     : MODENA  AUTOSTAZIONE
+  [V04] Dir:1 | Corse: 22 | Fermate:46 | 06:20-19:25 | Dest: N/D
+        Partenza : COGNENTO (MO2907)
+        Arrivo   : LA ROCCA (MO3233)
+        Nodi     : MODENA  AUTOSTAZIONE
+  [V05] Dir:0 | Corse:  2 | Fermate: 7 | 13:05-14:05 | Dest: N/D
+        Partenza : Sigonio Lancillotto (MO6237)
+        Arrivo   : MODENA  AUTOSTAZIONE (MO10)
+        Nodi     : MODENA  AUTOSTAZIONE
+  [V06] Dir:0 | Corse:  1 | Fermate:53 | 07:25-07:25 | Dest: N/D
+        Partenza : ALBARETO (MO75)
+        Arrivo   : COGNENTO (MO2907)
+        Nodi     : MODENA  AUTOSTAZIONE
+  [V07] Dir:0 | Corse:  1 | Fermate:24 | 20:15-20:15 | Dest: N/D
+        Partenza : ALBARETO (MO75)
+        Arrivo   : MODENA  AUTOSTAZIONE (MO10)
+        Nodi     : MODENA  AUTOSTAZIONE
+  [V08] Dir:0 | Corse:  1 | Fermate:52 | 07:00-07:00 | Dest: N/D
+        Partenza : LA ROCCA (MO3233)
+        Arrivo   : COGNENTO (MO2907)
+        Nodi     : MODENA  AUTOSTAZIONE
+  [V09] Dir:0 | Corse:  1 | Fermate:37 | 09:05-09:05 | Dest: N/D
+        Partenza : ALBARETO (MO75)
+        Arrivo   : POLO LEONARDO (MO6783)
+        Nodi     : MODENA  AUTOSTAZIONE
+  [V10] Dir:0 | Corse:  1 | Fermate:53 | 13:30-13:30 | Dest: N/D
+        Partenza : ALBARETO (MO75)
+        Arrivo   : COGNENTO (MO2907)
+        Nodi     : MODENA  AUTOSTAZIONE
+  [V11] Dir:0 | Corse:  1 | Fermate:27 | 06:09-06:09 | Dest: N/D
+        Partenza : MODENA  AUTOSTAZIONE (MO10)
+        Arrivo   : COGNENTO (MO2907)
+        Nodi     : MODENA  AUTOSTAZIONE
+  [V12] Dir:0 | Corse:  1 | Fermate:26 | 20:05-20:05 | Dest: N/D
+        Partenza : LA ROCCA (MO3233)
+        Arrivo   : MODENA  AUTOSTAZIONE (MO10)
+        Nodi     : MODENA  AUTOSTAZIONE
+  [V13] Dir:1 | Corse:  1 | Fermate:46 | 13:35-13:35 | Dest: N/D
+        Partenza : COGNENTO (MO2907)
+        Arrivo   : ALBARETO (MO75)
+        Nodi     : MODENA  AUTOSTAZIONE
+  [V14] Dir:1 | Corse:  1 | Fermate:21 | 20:15-20:15 | Dest: N/D
+        Partenza : COGNENTO (MO2907)
+        Arrivo   : MODENA  AUTOSTAZIONE (MO6120)
+        Nodi     : MODENA  AUTOSTAZIONE
+  [V15] Dir:1 | Corse:  1 | Fermate:26 | 06:49-06:49 | Dest: N/D
+        Partenza : MODENA  AUTOSTAZIONE (MO6120)
+        Arrivo   : LA ROCCA (MO6277)
+        Nodi     : MODENA  AUTOSTAZIONE
+  [V16] Dir:1 | Corse:  1 | Fermate: 7 | 07:55-07:55 | Dest: N/D
+        Partenza : MODENA  AUTOSTAZIONE (MO6120)
+        Arrivo   : Sigonio Lancillotto (MO6237)
+        Nodi     : MODENA  AUTOSTAZIONE
+
+LINEA MO12 | Corse totali: 166 | Varianti percorso: 8
+--------------------------------------------------------------------------------
+  [V01] Dir:1 | Corse: 70 | Fermate:35 | 06:50-19:43 | Dest: N/D
+        Partenza : NAZIONI (MOPALTEC3)
+        Arrivo   : POLO LEONARDO (MO6783)
+  [V02] Dir:0 | Corse: 67 | Fermate:37 | 06:27-19:02 | Dest: N/D
+        Partenza : POLO LEONARDO (MO6783)
+        Arrivo   : NAZIONI (MOPALTEC3)
+  [V03] Dir:0 | Corse:  7 | Fermate:29 | 13:07-15:11 | Dest: N/D
+        Partenza : POLO LEONARDO (MO6783)
+        Arrivo   : FINZI (MO7240)
+  [V04] Dir:0 | Corse:  6 | Fermate:24 | 19:28-20:18 | Dest: N/D
+        Partenza : POLO LEONARDO (MO6783)
+        Arrivo   : Fanti FS (MO125)
+  [V05] Dir:1 | Corse:  6 | Fermate:22 | 05:55-06:25 | Dest: N/D
+        Partenza : Fanti FS (MO1077)
+        Arrivo   : POLO LEONARDO (MO6783)
+  [V06] Dir:1 | Corse:  6 | Fermate:27 | 13:53-15:46 | Dest: N/D
+        Partenza : FINZI (MO7240)
+        Arrivo   : POLO LEONARDO (MO6783)
+  [V07] Dir:0 | Corse:  3 | Fermate:20 | 06:30-06:30 | Dest: N/D
+        Partenza : GARIBALDI (MO9)
+        Arrivo   : NAZIONI (MOPALTEC3)
+  [V08] Dir:0 | Corse:  1 | Fermate:19 | 13:05-13:05 | Dest: N/D
+        Partenza : POLO LEONARDO (MO6783)
+        Arrivo   : GARIBALDI (MO5111)
+
+LINEA MO3 | Corse totali: 274 | Varianti percorso: 18
+--------------------------------------------------------------------------------
+  [V01] Dir:1 | Corse: 62 | Fermate:40 | 06:15-19:45 | Dest: N/D
+        Partenza : RAGAZZI DEL 99 (MO7310)
+        Arrivo   : Nonantolana 1010 (MO6170)
+        Nodi     : STAZIONE FS
+  [V02] Dir:1 | Corse: 51 | Fermate:50 | 06:05-19:44 | Dest: N/D
+        Partenza : VACIGLIO (MO3309)
+        Arrivo   : Cap. MONTEFIORINO (MO3799)
+        Nodi     : STAZIONE FS
+  [V03] Dir:0 | Corse: 35 | Fermate:38 | 05:42-20:15 | Dest: N/D
+        Partenza : Cap. MONTEFIORINO (MO3799)
+        Arrivo   : RAGAZZI DEL 99 (MO7310)
+        Nodi     : STAZIONE FS
+  [V04] Dir:0 | Corse: 32 | Fermate:39 | 05:28-20:10 | Dest: N/D
+        Partenza : Cap. MONTEFIORINO (MO3799)
+        Arrivo   : VACIGLIO (MO3309)
+        Nodi     : STAZIONE FS
+  [V05] Dir:0 | Corse: 29 | Fermate:51 | 06:17-19:44 | Dest: N/D
+        Partenza : Nonantolana 1010 (MO6170)
+        Arrivo   : RAGAZZI DEL 99 (MO7310)
+        Nodi     : STAZIONE FS
+  [V06] Dir:0 | Corse: 22 | Fermate:52 | 05:50-19:50 | Dest: N/D
+        Partenza : Nonantolana 1010 (MO6170)
+        Arrivo   : VACIGLIO (MO3309)
+        Nodi     : STAZIONE FS
+  [V07] Dir:1 | Corse: 13 | Fermate:44 | 07:35-19:35 | Dest: N/D
+        Partenza : VACIGLIO (MO3309)
+        Arrivo   : Cap. MONTEFIORINO (MO3799)
+        Nodi     : STAZIONE FS
+  [V08] Dir:0 | Corse: 12 | Fermate:47 | 08:46-19:46 | Dest: N/D
+        Partenza : Nonantolana 1010 (MO6170)
+        Arrivo   : VACIGLIO (MO3309)
+        Nodi     : STAZIONE FS
+  [V09] Dir:1 | Corse:  3 | Fermate:16 | 05:41-06:30 | Dest: N/D
+        Partenza : Nonantolana (MO143)
+        Arrivo   : Cap. MONTEFIORINO (MO3799)
+  [V10] Dir:1 | Corse:  3 | Fermate:30 | 20:00-20:32 | Dest: N/D
+        Partenza : RAGAZZI DEL 99 (MO7310)
+        Arrivo   : STAZIONE FS (MO6119)
+        Nodi     : STAZIONE FS
+  [V11] Dir:1 | Corse:  3 | Fermate:30 | 20:00-20:40 | Dest: N/D
+        Partenza : VACIGLIO (MO3309)
+        Arrivo   : STAZIONE FS (MO6119)
+        Nodi     : STAZIONE FS
+  [V12] Dir:0 | Corse:  2 | Fermate:22 | 20:18-20:30 | Dest: N/D
+        Partenza : Nonantolana 1010 (MO6170)
+        Arrivo   : STAZIONE FS (MO6134)
+        Nodi     : STAZIONE FS
+  [V13] Dir:1 | Corse:  2 | Fermate:11 | 06:05-06:15 | Dest: N/D
+        Partenza : STAZIONE FS (MO6119)
+        Arrivo   : Nonantolana 1010 (MO6170)
+        Nodi     : STAZIONE FS
+  [V14] Dir:0 | Corse:  1 | Fermate:54 | 07:22-07:22 | Dest: N/D
+        Partenza : Nonantolana 1010 (MO6170)
+        Arrivo   : RAGAZZI DEL 99 (MO7310)
+        Nodi     : STAZIONE FS
+  [V15] Dir:0 | Corse:  1 | Fermate:42 | 07:43-07:43 | Dest: N/D
+        Partenza : Cap. MONTEFIORINO (MO3799)
+        Arrivo   : VACIGLIO (MO3309)
+        Nodi     : STAZIONE FS
+  [V16] Dir:1 | Corse:  1 | Fermate:53 | 13:30-13:30 | Dest: N/D
+        Partenza : VACIGLIO (MO3309)
+        Arrivo   : Cap. MONTEFIORINO (MO3799)
+        Nodi     : STAZIONE FS
+  [V17] Dir:1 | Corse:  1 | Fermate:43 | 13:38-13:38 | Dest: N/D
+        Partenza : RAGAZZI DEL 99 (MO7310)
+        Arrivo   : Nonantolana 1010 (MO6170)
+        Nodi     : STAZIONE FS
+  [V18] Dir:1 | Corse:  1 | Fermate:21 | 05:55-05:55 | Dest: N/D
+        Partenza : STAZIONE FS (MO6119)
+        Arrivo   : Cap. MONTEFIORINO (MO3799)
+        Nodi     : STAZIONE FS
+
+LINEA MO5 | Corse totali: 236 | Varianti percorso: 5
+--------------------------------------------------------------------------------
+  [V01] Dir:0 | Corse: 91 | Fermate:28 | 05:55-19:55 | Dest: N/D
+        Partenza : D'AVIA (MO6888)
+        Arrivo   : L A TORRE (MO6559)
+        Nodi     : MODENA  AUTOSTAZIONE
+  [V02] Dir:1 | Corse: 91 | Fermate:30 | 06:30-20:13 | Dest: N/D
+        Partenza : L A TORRE (MO6559)
+        Arrivo   : D'AVIA (MO6888)
+        Nodi     : MODENA  AUTOSTAZIONE
+  [V03] Dir:1 | Corse: 27 | Fermate:32 | 06:05-19:44 | Dest: N/D
+        Partenza : L A TORRE (MO6559)
+        Arrivo   : TRE OLMI (MO6859)
+        Nodi     : MODENA  AUTOSTAZIONE
+  [V04] Dir:0 | Corse: 21 | Fermate:30 | 09:12-20:20 | Dest: N/D
+        Partenza : TRE OLMI (MO6859)
+        Arrivo   : L A TORRE (MO6559)
+        Nodi     : MODENA  AUTOSTAZIONE
+  [V05] Dir:0 | Corse:  6 | Fermate:37 | 06:38-08:01 | Dest: N/D
+        Partenza : TRE OLMI (MO6859)
+        Arrivo   : L A TORRE (MO6559)
+        Nodi     : MODENA  AUTOSTAZIONE
+
+LINEA MO6 | Corse totali: 222 | Varianti percorso: 6
+--------------------------------------------------------------------------------
+  [V01] Dir:0 | Corse: 55 | Fermate:18 | 05:54-20:10 | Dest: N/D
+        Partenza : CHINNICI (MO106)
+        Arrivo   : BACCHINI AUTOSTAZIONE (MO6600)
+        Nodi     : BACCHINI AUTOSTAZIONE
+  [V02] Dir:1 | Corse: 53 | Fermate:17 | 06:14-19:47 | Dest: N/D
+        Partenza : BACCHINI AUTOSTAZIONE (MO6600)
+        Arrivo   : CHINNICI (MO106)
+        Nodi     : BACCHINI AUTOSTAZIONE
+  [V03] Dir:1 | Corse: 30 | Fermate:22 | 05:48-20:03 | Dest: N/D
+        Partenza : SANTI (MO6804)
+        Arrivo   : CHINNICI (MO106)
+        Nodi     : MODENA  AUTOSTAZIONE
+  [V04] Dir:0 | Corse: 28 | Fermate:24 | 06:14-19:30 | Dest: N/D
+        Partenza : CHINNICI (MO106)
+        Arrivo   : SANTI (MO6804)
+        Nodi     : BACCHINI AUTOSTAZIONE
+  [V05] Dir:0 | Corse: 28 | Fermate:28 | 06:34-19:50 | Dest: N/D
+        Partenza : CHINNICI (MO106)
+        Arrivo   : Villanova centro (MO16)
+        Nodi     : BACCHINI AUTOSTAZIONE
+  [V06] Dir:1 | Corse: 28 | Fermate:28 | 06:16-19:31 | Dest: N/D
+        Partenza : Villanova centro (MO16)
+        Arrivo   : CHINNICI (MO106)
+        Nodi     : MODENA  AUTOSTAZIONE
+
+LINEA MO8 | Corse totali: 236 | Varianti percorso: 6
+--------------------------------------------------------------------------------
+  [V01] Dir:1 | Corse:109 | Fermate:37 | 06:00-20:11 | Dest: N/D
+        Partenza : GAZZOTTI (MO6374)
+        Arrivo   : PANNI (MO6675)
+  [V02] Dir:0 | Corse: 93 | Fermate:37 | 05:55-20:05 | Dest: N/D
+        Partenza : PANNI (MO6675)
+        Arrivo   : GAZZOTTI (MO6374)
+  [V03] Dir:0 | Corse: 23 | Fermate:37 | 08:08-19:08 | Dest: N/D
+        Partenza : PANNI (MO6675)
+        Arrivo   : GAZZOTTI (MO6374)
+  [V04] Dir:1 | Corse:  8 | Fermate:35 | 08:12-15:42 | Dest: N/D
+        Partenza : GAZZOTTI (MO6374)
+        Arrivo   : PANNI (MO6675)
+  [V05] Dir:0 | Corse:  2 | Fermate:20 | 05:43-13:58 | Dest: N/D
+        Partenza : GARIBALDI (MO30)
+        Arrivo   : GAZZOTTI (MO6374)
+  [V06] Dir:1 | Corse:  1 | Fermate:18 | 05:40-05:40 | Dest: N/D
+        Partenza : GARIBALDI (MO5900)
+        Arrivo   : PANNI (MO6675)
+
+LINEA MO9 | Corse totali: 48 | Varianti percorso: 6
+--------------------------------------------------------------------------------
+  [V01] Dir:1 | Corse: 21 | Fermate:32 | 08:27-18:27 | Dest: N/D
+        Partenza : GOTTARDI (MO148)
+        Arrivo   : Virgilio capolinea (MO6873)
+        Nodi     : STAZIONE FS -> MODENA  AUTOSTAZIONE -> Virgilio capolinea
+  [V02] Dir:0 | Corse: 20 | Fermate:37 | 08:35-18:05 | Dest: N/D
+        Partenza : Virgilio capolinea (MO6873)
+        Arrivo   : GOTTARDI (MO148)
+        Nodi     : Virgilio capolinea -> Virgilio Metro -> MODENA  AUTOSTAZIONE -> STAZIONE FS
+  [V03] Dir:0 | Corse:  2 | Fermate:21 | 05:50-07:55 | Dest: N/D
+        Partenza : MODENA  AUTOSTAZIONE (MO6120)
+        Arrivo   : GOTTARDI (MO149)
+        Nodi     : MODENA  AUTOSTAZIONE -> STAZIONE FS
+  [V04] Dir:0 | Corse:  2 | Fermate:17 | 18:35-19:05 | Dest: N/D
+        Partenza : Virgilio capolinea (MO6873)
+        Arrivo   : MODENA  AUTOSTAZIONE (MO6120)
+        Nodi     : Virgilio capolinea -> Virgilio Metro -> MODENA  AUTOSTAZIONE
+  [V05] Dir:1 | Corse:  2 | Fermate:17 | 08:10-08:20 | Dest: N/D
+        Partenza : STAZIONE FS (MO6133)
+        Arrivo   : Virgilio capolinea (MO6873)
+        Nodi     : STAZIONE FS -> MODENA  AUTOSTAZIONE -> Virgilio capolinea
+  [V06] Dir:0 | Corse:  1 | Fermate:21 | 08:45-08:45 | Dest: N/D
+        Partenza : Virgilio capolinea (MO6873)
+        Arrivo   : STAZIONE FS (MO6134)
+        Nodi     : Virgilio capolinea -> Virgilio Metro -> MODENA  AUTOSTAZIONE -> STAZIONE FS

@@ -1,0 +1,4 @@
+humans\axyz\man01.hum
+humans\axyz\man02.hum
+humans\axyz\woman01.hum
+humans\axyz\woman02.hum

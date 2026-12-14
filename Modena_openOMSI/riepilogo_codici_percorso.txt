@@ -1,0 +1,165 @@
+ELENCO CODICI PERCORSO MODENA (PROVVISORI)
+================================================================================
+
+LINEA MO7
+--------------------------------------------------------------------------------
+  Cod. 700  | V01 | Corse:130 | GOTTARDI -> GRAMSCI
+  Cod. 701  | V02 | Corse:128 | GRAMSCI -> GOTTARDI
+  Cod. 702  | V03 | Corse: 10 | STAZIONE FS -> GOTTARDI
+  Cod. 703  | V04 | Corse:  7 | GOTTARDI -> STAZIONE FS
+  Cod. 704  | V05 | Corse:  1 | GOTTARDI -> MODENA AUTOSTAZIONE
+
+LINEA MO11
+--------------------------------------------------------------------------------
+  Cod. 1100 | V01 | Corse: 73 | SANT'ANNA CAPOLINEA -> ZODIACO
+  Cod. 1101 | V02 | Corse: 72 | ZODIACO -> SANT'ANNA CAPOLINEA
+  Cod. 1102 | V03 | Corse:  1 | ZODIACO -> STAZIONE FS
+
+LINEA MO2
+--------------------------------------------------------------------------------
+  Cod. 200  | V01 | Corse:114 | SANT'ANNA CAPOLINEA -> SAN DAMASO
+  Cod. 201  | V02 | Corse:112 | SAN DAMASO -> SANT'ANNA CAPOLINEA
+  Cod. 202  | V03 | Corse: 61 | SANT'ANNA CAPOLINEA -> SAN DONNINO
+  Cod. 203  | V04 | Corse: 54 | SAN DONNINO -> SANT'ANNA CAPOLINEA
+  Cod. 204  | V05 | Corse:  9 | SAN DONNINO -> SANT'ANNA CAPOLINEA
+  Cod. 205  | V06 | Corse:  1 | MODENA AUTOSTAZIONE -> SAN DONNINO
+  Cod. 206  | V07 | Corse:  1 | SAN DAMASO -> MODENA AUTOSTAZIONE
+
+LINEA MO13
+--------------------------------------------------------------------------------
+  Cod. 1300 | V01 | Corse: 69 | SANT'ANNA CAPOLINEA -> OSPEDALE BAGGIOVARA
+  Cod. 1301 | V02 | Corse: 67 | OSPEDALE BAGGIOVARA -> SANT'ANNA CAPOLINEA
+  Cod. 1302 | V03 | Corse: 15 | CARCERI -> OSPEDALE BAGGIOVARA
+  Cod. 1303 | V04 | Corse: 12 | OSPEDALE BAGGIOVARA -> CARCERI
+  Cod. 1304 | V05 | Corse:  4 | OSPEDALE BAGGIOVARA -> SANT'ANNA CAPOLINEA
+  Cod. 1305 | V06 | Corse:  3 | OSPEDALE BAGGIOVARA -> CARCERI
+  Cod. 1306 | V07 | Corse:  1 | MODENA AUTOSTAZIONE -> OSPEDALE BAGGIOVARA
+
+LINEA MO13F
+--------------------------------------------------------------------------------
+  Cod. 1307 | V01 | Corse: 59 | SANT'ANNA CAPOLINEA -> OSPEDALE BAGGIOVARA
+  Cod. 1308 | V02 | Corse: 39 | OSPEDALE BAGGIOVARA -> SANT'ANNA CAPOLINEA
+  Cod. 1309 | V03 | Corse: 20 | OSPEDALE BAGGIOVARA -> SANT'ANNA CAPOLINEA
+  Cod. 1310 | V04 | Corse: 15 | CARCERI -> OSPEDALE BAGGIOVARA
+  Cod. 1311 | V05 | Corse: 13 | OSPEDALE BAGGIOVARA -> CARCERI
+  Cod. 1312 | V06 | Corse:  3 | OSPEDALE BAGGIOVARA -> CARCERI
+  Cod. 1313 | V07 | Corse:  1 | MODENA AUTOSTAZIONE -> OSPEDALE BAGGIOVARA
+
+LINEA MO7F
+--------------------------------------------------------------------------------
+  Cod. 705  | V01 | Corse: 80 | GRAMSCI -> GOTTARDI
+  Cod. 706  | V02 | Corse: 78 | GOTTARDI -> GRAMSCI
+  Cod. 707  | V03 | Corse:  6 | GOTTARDI -> STAZIONE FS
+  Cod. 708  | V04 | Corse:  4 | STAZIONE FS -> GOTTARDI
+  Cod. 709  | V05 | Corse:  1 | GOTTARDI -> MODENA AUTOSTAZIONE
+
+LINEA MO4
+--------------------------------------------------------------------------------
+  Cod. 400  | V01 | Corse:143 | GALILEI -> VACIGLIO NORD
+  Cod. 401  | V02 | Corse:131 | VACIGLIO NORD -> GALILEI
+  Cod. 402  | V03 | Corse: 12 | VACIGLIO NORD -> GALILEI
+  Cod. 403  | V04 | Corse:  2 | MODENA AUTOSTAZIONE -> GALILEI
+  Cod. 404  | V05 | Corse:  2 | GALILEI -> STAZIONE FS
+  Cod. 405  | V06 | Corse:  1 | VACIGLIO NORD -> MODENA AUTOSTAZIONE
+
+LINEA MO1
+--------------------------------------------------------------------------------
+  Cod. 100  | V01 | Corse: 91 | ARIETE -> MARINUZZI
+  Cod. 101  | V02 | Corse: 90 | MARINUZZI -> ARIETE
+  Cod. 102  | V03 | Corse: 48 | MODENA EST -> ARIETE
+  Cod. 103  | V04 | Corse: 47 | ARIETE -> MODENA EST
+  Cod. 104  | V05 | Corse:  3 | POLO LEONARDO -> MODENA EST
+  Cod. 105  | V06 | Corse:  2 | MODENA EST -> POLO LEONARDO
+  Cod. 106  | V07 | Corse:  1 | MODENA AUTOSTAZIONE -> MODENA EST
+  Cod. 107  | V08 | Corse:  1 | POLO LEONARDO -> MODENA AUTOSTAZIONE
+  Cod. 108  | V09 | Corse:  1 | POLO LEONARDO -> MARINUZZI
+  Cod. 109  | V10 | Corse:  1 | DEGLI SCARLATTI -> POLO LEONARDO
+  Cod. 110  | V11 | Corse:  1 | BONACINI -> POLO LEONARDO
+  Cod. 111  | V12 | Corse:  1 | STAZIONE FS -> VILLAGGIO Z
+  Cod. 112  | V13 | Corse:  1 | MARINUZZI -> POLO LEONARDO
+
+LINEA MO10
+--------------------------------------------------------------------------------
+  Cod. 1000 | V01 | Corse: 38 | COGNENTO -> ALBARETO
+  Cod. 1001 | V02 | Corse: 37 | ALBARETO -> COGNENTO
+  Cod. 1002 | V03 | Corse: 22 | LA ROCCA -> COGNENTO
+  Cod. 1003 | V04 | Corse: 22 | COGNENTO -> LA ROCCA
+  Cod. 1004 | V05 | Corse:  2 | SIGONIO LANCILLOTTO -> MODENA AUTOSTAZIONE
+  Cod. 1005 | V06 | Corse:  1 | MODENA AUTOSTAZIONE -> COGNENTO
+  Cod. 1006 | V07 | Corse:  1 | LA ROCCA -> COGNENTO
+  Cod. 1007 | V08 | Corse:  1 | ALBARETO -> COGNENTO
+  Cod. 1008 | V09 | Corse:  1 | ALBARETO -> POLO LEONARDO
+  Cod. 1009 | V10 | Corse:  1 | ALBARETO -> COGNENTO
+  Cod. 1010 | V11 | Corse:  1 | LA ROCCA -> MODENA AUTOSTAZIONE
+  Cod. 1011 | V12 | Corse:  1 | ALBARETO -> MODENA AUTOSTAZIONE
+  Cod. 1012 | V13 | Corse:  1 | MODENA AUTOSTAZIONE -> LA ROCCA
+  Cod. 1013 | V14 | Corse:  1 | MODENA AUTOSTAZIONE -> SIGONIO LANCILLOTTO
+  Cod. 1014 | V15 | Corse:  1 | COGNENTO -> ALBARETO
+  Cod. 1015 | V16 | Corse:  1 | COGNENTO -> MODENA AUTOSTAZIONE
+
+LINEA MO12
+--------------------------------------------------------------------------------
+  Cod. 1200 | V01 | Corse: 70 | NAZIONI -> POLO LEONARDO
+  Cod. 1201 | V02 | Corse: 67 | POLO LEONARDO -> NAZIONI
+  Cod. 1202 | V03 | Corse:  7 | POLO LEONARDO -> FINZI
+  Cod. 1203 | V04 | Corse:  6 | POLO LEONARDO -> FANTI FS
+  Cod. 1204 | V05 | Corse:  6 | FANTI FS -> POLO LEONARDO
+  Cod. 1205 | V06 | Corse:  6 | FINZI -> POLO LEONARDO
+  Cod. 1206 | V07 | Corse:  3 | GARIBALDI -> NAZIONI
+  Cod. 1207 | V08 | Corse:  1 | POLO LEONARDO -> GARIBALDI
+
+LINEA MO3
+--------------------------------------------------------------------------------
+  Cod. 300  | V01 | Corse: 62 | RAGAZZI DEL 99 -> NONANTOLANA 1010
+  Cod. 301  | V02 | Corse: 51 | VACIGLIO -> CAP. MONTEFIORINO
+  Cod. 302  | V03 | Corse: 35 | CAP. MONTEFIORINO -> RAGAZZI DEL 99
+  Cod. 303  | V04 | Corse: 32 | CAP. MONTEFIORINO -> VACIGLIO
+  Cod. 304  | V05 | Corse: 29 | NONANTOLANA 1010 -> RAGAZZI DEL 99
+  Cod. 305  | V06 | Corse: 22 | NONANTOLANA 1010 -> VACIGLIO
+  Cod. 306  | V07 | Corse: 13 | VACIGLIO -> CAP. MONTEFIORINO
+  Cod. 307  | V08 | Corse: 12 | NONANTOLANA 1010 -> VACIGLIO
+  Cod. 308  | V09 | Corse:  3 | NONANTOLANA -> CAP. MONTEFIORINO
+  Cod. 309  | V10 | Corse:  3 | RAGAZZI DEL 99 -> STAZIONE FS
+  Cod. 310  | V11 | Corse:  3 | VACIGLIO -> STAZIONE FS
+  Cod. 311  | V12 | Corse:  2 | NONANTOLANA 1010 -> STAZIONE FS
+  Cod. 312  | V13 | Corse:  2 | STAZIONE FS -> NONANTOLANA 1010
+  Cod. 313  | V14 | Corse:  1 | NONANTOLANA 1010 -> RAGAZZI DEL 99
+  Cod. 314  | V15 | Corse:  1 | CAP. MONTEFIORINO -> VACIGLIO
+  Cod. 315  | V16 | Corse:  1 | STAZIONE FS -> CAP. MONTEFIORINO
+  Cod. 316  | V17 | Corse:  1 | VACIGLIO -> CAP. MONTEFIORINO
+  Cod. 317  | V18 | Corse:  1 | RAGAZZI DEL 99 -> NONANTOLANA 1010
+
+LINEA MO5
+--------------------------------------------------------------------------------
+  Cod. 500  | V01 | Corse: 91 | D'AVIA -> L A TORRE
+  Cod. 501  | V02 | Corse: 91 | L A TORRE -> D'AVIA
+  Cod. 502  | V03 | Corse: 27 | L A TORRE -> TRE OLMI
+  Cod. 503  | V04 | Corse: 21 | TRE OLMI -> L A TORRE
+  Cod. 504  | V05 | Corse:  6 | TRE OLMI -> L A TORRE
+
+LINEA MO6
+--------------------------------------------------------------------------------
+  Cod. 600  | V01 | Corse: 55 | CHINNICI -> BACCHINI AUTOSTAZIONE
+  Cod. 601  | V02 | Corse: 53 | BACCHINI AUTOSTAZIONE -> CHINNICI
+  Cod. 602  | V03 | Corse: 30 | SANTI -> CHINNICI
+  Cod. 603  | V04 | Corse: 28 | CHINNICI -> SANTI
+  Cod. 604  | V05 | Corse: 28 | CHINNICI -> VILLANOVA CENTRO
+  Cod. 605  | V06 | Corse: 28 | VILLANOVA CENTRO -> CHINNICI
+
+LINEA MO8
+--------------------------------------------------------------------------------
+  Cod. 800  | V01 | Corse:109 | GAZZOTTI -> PANNI
+  Cod. 801  | V02 | Corse: 93 | PANNI -> GAZZOTTI
+  Cod. 802  | V03 | Corse: 23 | PANNI -> GAZZOTTI
+  Cod. 803  | V04 | Corse:  8 | GAZZOTTI -> PANNI
+  Cod. 804  | V05 | Corse:  2 | GARIBALDI -> GAZZOTTI
+  Cod. 805  | V06 | Corse:  1 | GARIBALDI -> PANNI
+
+LINEA MO9
+--------------------------------------------------------------------------------
+  Cod. 900  | V01 | Corse: 21 | GOTTARDI -> VIRGILIO CAPOLINEA
+  Cod. 901  | V02 | Corse: 20 | VIRGILIO CAPOLINEA -> GOTTARDI
+  Cod. 902  | V03 | Corse:  2 | MODENA AUTOSTAZIONE -> GOTTARDI
+  Cod. 903  | V04 | Corse:  2 | VIRGILIO CAPOLINEA -> MODENA AUTOSTAZIONE
+  Cod. 904  | V05 | Corse:  2 | STAZIONE FS -> VIRGILIO CAPOLINEA
+  Cod. 905  | V06 | Corse:  1 | VIRGILIO CAPOLINEA -> STAZIONE FS
