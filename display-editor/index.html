@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="omsi-htmlpage" content="modern" />
+	<title>Aesys Modena SETA - Direct .OTF Display &amp; openOMSI</title>
+	<link rel="stylesheet" href="style.css">
+	<meta >
+</head>
+<body class="studio-mode">
+	<div id="led-stage">
+		<canvas id="ledCanvas" width="1792" height="256"></canvas>
+	</div>
+	<div id="studio-ui">
+		<!-- Blocco 1: Numero Linea (aesys-14x24m) -->
+		<div class="group">
+			<h3>1. Linea (aesys-14x24m.otf)</h3>
+			<label>Numero / Variante (es. 3, 5, 3B, 7, 11, 13F)
+				<input id="inpLine" type="text" value="3B" maxlength="4" autocomplete="off">
+			</label>
+			<label>Altezza numero (centrato verticale)
+				<select id="selLineHeight">
+					<option value="24">24 unità (Nativo 1:1)</option>
+					<option value="28" selected>28 unità (Quasi piena altezza)</option>
+					<option value="30">30 unità (Piena altezza pannello)</option>
+				</select>
+			</label>
+			<label>Larghezza colonna linea (unità)
+				<input id="inpLineCols" type="number" min="18" max="64" value="36" autocomplete="off">
+			</label>
+		</div>
+		<!-- Blocco 2: Layout & Font Destinazione -->
+		<div class="group">
+			<h3>2. Struttura &amp; Font Destinazione</h3>
+			<label>Modalità Display SETA
+				<select id="selLayout" autocomplete="off">
+					<option value="2row_ticker" selected>1 Riga Destinazione + Salgo e convalido</option>
+					<option value="2row_16x16">2 Righe Destinazione (senza ticker)</option>
+					<option value="3row_ticker">3 Righe (Riga 1 + Riga 2 + Salgo e convalido)</option>
+					<option value="1row_full">1 Riga Destinazione (senza ticker)</option>
+				</select>
+			</label>
+			<label>Font Destinazione
+				<select id="selDestFont" autocomplete="off">
+					<option value="auto" selected>Automatico (Condensato 7x14m / Espanso 14x24m)</option>
+					<option value="condensed_7x14m">Condensato (7x14m)</option>
+					<option value="compact_6x10m">Laterale / Compatto (6x10m)</option>
+					<option value="dual_16x16">Quadrato 16×16 (16x16 - 2 o 3 righe)</option>
+					<option value="expanded_14x24m">Espanso (14x24m largo)</option>
+					<option value="normal_14x24m">Standard 1:1 (14x24m)</option>
+				</select>
+			</label>
+			<label>Riga 1 (MAIUSCOLO)
+				<input id="inpDest1" type="text" value="NONANTOLANA 1010" autocomplete="off">
+			</label>
+			<label>Riga 2 (per layout 2 righe o 3 righe)
+				<input id="inpDest2" type="text" autocomplete="off">
+			</label>
+		</div>
+		<!-- Blocco 3: Proporzioni & Ticker -->
+		<div class="group">
+			<h3>3. Proporzioni &amp; Riga Scorrevole</h3>
+			<label>Altezza verticale condensato/laterale (2 righe)
+				<select id="selCondHeight" autocomplete="off">
+					<option value="20" selected>20 unità (Allungato verticale, tratto originale)</option>
+					<option value="17">17 unità (Medio verticale)</option>
+					<option value="14">14 unità (Nativo 7×14)</option>
+					<option value="10">10 unità (Nativo 6×10)</option>
+				</select>
+			</label>
+			<label>Espansione orizzontale font espanso (<span id="lblExpand">1.35</span>×)
+				<input id="rngExpand" type="range" min="100" max="175" value="135" autocomplete="off">
+			</label>
+			<label>Testo riga scorrevole (solo destra basso)
+				<input id="inpTicker" type="text" value="Salgo e convalido" autocomplete="off">
+			</label>
+			<label>Font riga scorrevole
+				<select id="selTickerFont" autocomplete="off">
+					<option value="AesysLowercase8" selected>Aesys Proporzionale Minuscole (8 righe)</option>
+					<option value="Aesys7x14M">aesys-7x14m.otf (Solo Maiuscolo / Small-Caps)</option>
+					<option value="Aesys6x10M">aesys-6x10m.otf (Laterale / Compatto)</option>
+				</select>
+			</label>
+			<label>Velocità scorrimento (unità/sec)
+				<input id="rngSpeed" type="range" min="8" max="48" value="24" autocomplete="off">
+			</label>
+		</div>
+		<!-- Blocco 4: Pannello & File OTF -->
+		<div class="group">
+			<h3>4. Formato Pannello &amp; File .OTF</h3>
+			<label>Proporzioni pannello
+				<select id="selMatrix" autocomplete="off">
+					<option value="224x32" selected>Anteriore Standard (1792 × 256 px / 7:1)</option>
+					<option value="256x32">Anteriore Extra-Wide (2048 × 256 px / 8:1)</option>
+					<option value="192x32">Anteriore Compatta (1536 × 256 px / 6:1)</option>
+					<option value="144x32">Laterale (1152 × 256 px / 4.5:1)</option>
+					<option value="44x32">Posteriore Solo Numero (352 × 256 px)</option>
+				</select>
+			</label>
+			<label>Colore LED Aesys
+				<select id="selColor" autocomplete="off">
+					<option value="#ff9d00" selected>Ambra Classico SETA (#FF9D00)</option>
+					<option value="#ffb700">Ambra Caldo (#FFB700)</option>
+					<option value="#f4f7ff">Bianco Freddo Nuovi Bus (#F4F7FF)</option>
+				</select>
+			</label>
+			<label>Alone luminoso
+				<input id="rngGlow" type="range" min="0" max="12" value="4" autocomplete="off">
+			</label>
+			<div class="btn-row">
+				<button id="btnLoadFonts">Seleziona i file .OTF</button>
+				<input id="fileFonts" type="file" accept=".otf,.ttf" multiple style="display:none" autocomplete="off">
+			</div>
+			<div class="status-list">
+				<div id="st14x24" class="warn">aesys-14x24m.otf: verifica...</div>
+				<div id="st16x16" class="warn">aesys-16x16.otf: verifica...</div>
+				<div id="st7x14" class="warn">aesys-7x14m.otf: verifica...</div>
+				<div id="st6x10" class="warn">aesys-6x10m.otf: verifica...</div>
+			</div>
+		</div>
+		<!-- Barra Preset e Salvataggio -->
+		<div class="presets-bar">
+			<div class="btn-row" id="quickPresets">
+				<button data-preset="3">3 MATTARELLA</button>
+				<button data-preset="5">5 LA TORRE (Espanso)</button>
+				<button data-preset="3B">3B NONANTOLANA 1010</button>
+				<button data-preset="7_16">7 STAZIONE FS / AUTOSTAZIONE (2×16)</button>
+				<button data-preset="7_3R_16">7 3 RIGHE (Font 16×16)</button>
+				<button data-preset="7_3R">7 3 RIGHE (Font 7×14)</button>
+				<button data-preset="LAT_6x10">LAT 6×10 (Laterale 144×32)</button>
+				<button data-preset="11Z">11 ZODIACO (Espanso)</button>
+			</div>
+			<div class="btn-row">
+				<button class="primary" id="btnSavePreset">Salva Preset Corrente</button>
+				<button id="btnExportJson">Esporta JSON Stili</button>
+				<button id="btnImportJson">Importa JSON</button>
+				<button id="btnExportPng">Scarica PNG</button>
+				<input id="fileJson" type="file" accept=".json" style="display:none" autocomplete="off">
+			</div>
+		</div>
+	</div>
+	<script src="script.js"></script>
+</body>
+</html>
