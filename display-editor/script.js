@@ -210,15 +210,15 @@ function drawDirectFont(text, box, fontFamily, nativePx, targetH, scaleX = 1.0, 
     const rawW = Math.max(1, m.width);
 
     const scaleY = targetH / inkH;
-    const maxFitScaleX = (box.w - 8) / rawW;
-    const effScaleX = scaleX > maxFitScaleX ? Math.max(0.55, maxFitScaleX) : scaleX;
+    const maxFitScaleX = Math.max(0.45, (box.w - 4) / rawW);
+    const effScaleX = Math.min(scaleX, maxFitScaleX);
 
     const finalW = rawW * effScaleX;
     const finalH = inkH * scaleY;
 
     const drawX = align === "center"
         ? box.x + (box.w - finalW) / 2
-        : box.x + 4;
+        : box.x + 2;
     const baselineY = box.y + (box.h - finalH) / 2 + ascent * scaleY;
 
     ctx.translate(drawX, baselineY);
@@ -356,8 +356,7 @@ function renderDisplay() {
     // 1. Numero linea a sinistra con aesys-14x24m.otf (centrato verticalmente)
     const cleanLine = (line || "").trim().toUpperCase();
     const lineBox = { x: 0, y: 0, w: leftUnits * scale, h: rows * scale };
-    const lineScaleX = cleanLine.length >= 3 ? 0.78 : (cleanLine.length === 2 ? 0.92 : 1.0);
-    drawDirectFont(cleanLine, lineBox, "Aesys14x24M", 24 * scale, lineH * scale, lineScaleX, "center");
+    drawDirectFont(cleanLine, lineBox, "Aesys14x24M", 24 * scale, lineH * scale, 1.0, "center", false);
 
     // 2. Area destra
     if (!isRearOnly) {
